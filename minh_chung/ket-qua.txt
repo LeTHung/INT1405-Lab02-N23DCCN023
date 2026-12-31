@@ -1,0 +1,16 @@
+[stub] -> {'cmd': 'RESOLVE', 'name': 'node-A'}
+[server] dispatch registry.handle_client
+[stub] <- {'ok': False, 'error': 'name not found'}
+[stub] -> {'cmd': 'REGISTER', 'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5101}
+[server] dispatch registry.handle_client
+[stub] <- {'ok': True, 'node': {'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5101, 'last_seen': 1798701517.0359886}}
+[stub] -> {'cmd': 'RESOLVE', 'name': 'node-A'}
+[server] dispatch registry.handle_client
+[stub] <- {'ok': True, 'node': {'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5101, 'last_seen': 1798701517.0359886}}
+[stub] -> {'cmd': 'REGISTER', 'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5201}
+[server] dispatch registry.handle_client
+[stub] <- {'ok': True, 'node': {'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5201, 'last_seen': 1798701517.0378027}}
+[stub] -> {'cmd': 'RESOLVE', 'name': 'node-A'}
+[server] dispatch registry.handle_client
+[stub] <- {'ok': True, 'node': {'node_id': 0, 'name': 'node-A', 'host': '127.0.0.1', 'port': 5201, 'last_seen': 1798701517.0378027}}
+[PASS] unknown name, registration, lookup and address update
